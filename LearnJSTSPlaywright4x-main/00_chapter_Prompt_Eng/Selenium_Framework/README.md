@@ -106,8 +106,6 @@ Selenium_Framework/
 - **Apache Maven**: Version 3.8.0 or higher
 - **Web Browsers**: Google Chrome, Mozilla Firefox, or Microsoft Edge installed
 
-Environment-specific configuration files must not contain account passwords. Supply credentials as system properties (for example, `-Dadmin.password=...`) when a test requires them.
-
 ---
 
 ## Execution Guide
